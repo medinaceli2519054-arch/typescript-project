@@ -44,6 +44,6 @@ Open your browser and visit:
 
 `http://localhost:3000`
 
-Author
+Author:
 Medinaceli, John Christopher M.
 BSCS2A
